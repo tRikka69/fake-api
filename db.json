@@ -1,0 +1,12 @@
+{
+  "users": [
+    { "id": 1, "name": "Alice", "email": "alice@example.com", "role": "admin" },
+    { "id": 2, "name": "Bob", "email": "bob@example.com", "role": "user" },
+    { "id": 3, "name": "Charlie", "email": "charlie@example.com", "role": "moderator" }
+  ],
+  "posts": [
+    { "id": 1, "title": "Hello REST", "userId": 1, "tags": ["intro", "rest"] },
+    { "id": 2, "title": "JSON Tips", "userId": 2, "tags": ["json"] },
+    { "id": 3, "title": "Advanced REST", "userId": 1, "tags": ["api", "network"] }
+  ]
+}
